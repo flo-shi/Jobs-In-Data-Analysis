@@ -79,12 +79,11 @@ Jobs-In-Data-Analysis/
 
 This project aims to answer questions such as:
 
-- Which data roles have the highest salaries?
-- Which skills appear most frequently in job postings?
-- Which countries or regions offer the highest-paying jobs?
-- How common are remote jobs?
+- How have salaries changed over time?
+- Which job categories are the highest paying?
+- Which specific job titles command the highest salaries?
+- Which job titles belong to each job category?
 - How does salary vary with experience level?
-- Which programming languages are most in demand?
 
 ---
 
@@ -100,14 +99,18 @@ This project aims to answer questions such as:
 
 ---
 
-## Future Improvements
+## Key Findings
 
-- Build an interactive Power BI dashboard.
-- Add advanced statistical analysis.
-- Include machine learning predictions for salary estimation.
-- Automate data updates.
+- Machine Learning & AI had the highest average salary ($179K).
+- Data Analysis recorded the lowest average salary ($109K).
+- Salaries increased consistently from 2020–2023.
+- Executive-level professionals earned over twice as much as entry-level professionals.
 
----
+## Recommendations
+
+- Professionals seeking higher salaries should consider specializing in AI and Machine Learning.
+- Organizations should benchmark compensation against industry trends.
+- Entry-level professionals should focus on gaining experience, as experience has the strongest relationship with salary.
 
 ## Author
 
