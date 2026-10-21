@@ -1,0 +1,10 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
